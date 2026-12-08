@@ -24,3 +24,4 @@ def menu_utama():
             print("Pilihan Tidak Tersedia!")
 
 menu_utama()
+print("="*45)
